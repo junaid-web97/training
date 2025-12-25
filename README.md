@@ -1,0 +1,2 @@
+# training
+to learn devops
